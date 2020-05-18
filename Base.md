@@ -1,0 +1,1 @@
+The underlying template structure for the boilerplate revolves around a base layout which is extended into the individual page templates in the project. For more information on this concept, [please reference this article](https://designers.hubspot.com/docs/building-blocks/themes/hubspot-cms-boilerplate#hubspot-cms-boilerplate-structure).
