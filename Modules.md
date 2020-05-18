@@ -4,20 +4,30 @@ In addition to the [default HubSpot modules](https://designers.hubspot.com/docs/
 
 ### Card Section:
 
-The card section module features repeater that allows you to add or remove cards that include an image, title, an summary text. 
+![Card section module](https://cdn2.hubspot.net/hubfs/7303166/Boilerplate/card-section.png)
+
+The card section module features a repeater that allows you to easily add or remove cards that include an image, title, and summary text. 
 
 ### Customizable Button:
+
+![Customizable button module](https://cdn2.hubspot.net/hubfs/7303166/Boilerplate/customizable-button.png)
 
 The customizable button module is a simple button that allows you to change the link and button text. 
 
 ### Menu Section:
 
+![Menu section module](https://cdn2.hubspot.net/hubfs/7303166/Boilerplate/menu-section.png)
+
 The menu section module is a customized menu that leverages the [HubL menu function](https://designers.hubspot.com/docs/hubl/functions#menu) and [HubL menu node variables](https://designers.hubspot.com/docs/hubl/variables#menu-node-variables).  
 
 ### Pricing Card:
 
-The pricing card module is a pricing card that allows you to update the header, summary text, list items, list item icon, price, button text, and button link. 
+![Pricing card module](https://cdn2.hubspot.net/hubfs/7303166/Boilerplate/pricing-card.png)
+
+The pricing card module allows you to update the header, summary text, list items, list item icons, price, button text, and button link. 
 
 ### Social Follow:
 
-The social follow module is a repeatable set of social icons that are used to link social media accounts. There are several default social accounts available and an option to choose a custom icon from HubSpot’s set of icons from the icon field. 
+![Social follow module](https://cdn2.hubspot.net/hubfs/7303166/Boilerplate/social-follow.png)
+
+The social follow module is a repeatable set of social icons that are used to link to social media accounts. There are several default social accounts available and an option to choose a custom icon from HubSpot’s set of icons included in the icon field. 
