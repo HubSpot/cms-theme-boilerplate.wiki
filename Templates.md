@@ -1,0 +1,5 @@
+The HubSpot CMS Boilerplate consists of 18 different templates, with one template for the blog listing layout, one template for the blog post layout, four website page templates, one landing page template, and 11 system templates. 
+
+The templates are built using a mix of HTML and HubSpot’s templating language called [HubL](https://designers.hubspot.com/docs/hubl). All landing page and website page templates in the HubSpot CMS Boilerplate use [drag and drop areas](https://designers.hubspot.com/docs/templates/drag-and-drop-areas) to make it easy for a content creators and marketers to add or remove content and modules right from the page editor. 
+
+To learn more about creating coded templates, [please reference this article](https://designers.hubspot.com/docs/building-blocks/templates/html-hubl-templates). 
