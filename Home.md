@@ -10,4 +10,4 @@
   * JavaScript
   * Themes
 * Upgrade guide
-* Resources
+* [Resources](https://github.com/HubSpot/cms-theme-boilerplate/wiki/Resources)
