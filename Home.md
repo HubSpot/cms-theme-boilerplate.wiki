@@ -1,3 +1,5 @@
+The HubSpot CMS Boilerplate is a great starting point for building a website on the HubSpot CMS. To keep your projects up to date with the HubSpot CMS Boilerplate repository we'd recommend following and starring the repository and keeping track of new releases.
+
 ### Table of contents:
 * [Home](https://github.com/HubSpot/cms-theme-boilerplate/wiki)
 * [Getting started](https://github.com/HubSpot/cms-theme-boilerplate/wiki/Getting-started)
