@@ -1,6 +1,6 @@
 ### Table of contents:
 * [Home](https://github.com/HubSpot/cms-theme-boilerplate/wiki)
-* Getting started
+* [Getting started](https://github.com/HubSpot/cms-theme-boilerplate/wiki/Getting-started)
 * Contents:
   * Modules
   * Partials
