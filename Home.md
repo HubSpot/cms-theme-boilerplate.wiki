@@ -4,7 +4,7 @@
 * Contents:
   * [Modules](https://github.com/HubSpot/cms-theme-boilerplate/wiki/Modules)
   * [Partials](https://github.com/HubSpot/cms-theme-boilerplate/wiki/Partials)
-  * Templates
+  * [Templates](https://github.com/HubSpot/cms-theme-boilerplate/wiki/Templates)
   * [Base](https://github.com/HubSpot/cms-theme-boilerplate/wiki/Base)
   * CSS
   * JavaScript
