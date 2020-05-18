@@ -6,8 +6,8 @@
   * [Partials](https://github.com/HubSpot/cms-theme-boilerplate/wiki/Partials)
   * [Templates](https://github.com/HubSpot/cms-theme-boilerplate/wiki/Templates)
   * [Base](https://github.com/HubSpot/cms-theme-boilerplate/wiki/Base)
-  * CSS
-  * JavaScript
-  * Themes
+  * [CSS](https://github.com/HubSpot/cms-theme-boilerplate/wiki/CSS)
+  * [JavaScript](https://github.com/HubSpot/cms-theme-boilerplate/wiki/JavaScript)
+  * [Themes](https://github.com/HubSpot/cms-theme-boilerplate/wiki/Themes)
 * [Upgrade guide](https://github.com/HubSpot/cms-theme-boilerplate/wiki/Upgrade-guide)
 * [Resources](https://github.com/HubSpot/cms-theme-boilerplate/wiki/Resources)
