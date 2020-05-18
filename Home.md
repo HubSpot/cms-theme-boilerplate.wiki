@@ -1,0 +1,15 @@
+# Home
+
+**Table of contents:** 
+* [Home](https://github.com/HubSpot/cms-theme-boilerplate/wiki)
+* Getting started
+* Contents:
+  * Modules
+  * Partials
+  * Templates
+  * Base
+  * CSS
+  * JavaScript
+  * Themes
+* Upgrade guide
+* Resources
