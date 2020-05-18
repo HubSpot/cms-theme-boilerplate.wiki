@@ -2,7 +2,7 @@
 * [Home](https://github.com/HubSpot/cms-theme-boilerplate/wiki)
 * [Getting started](https://github.com/HubSpot/cms-theme-boilerplate/wiki/Getting-started)
 * Contents:
-  * Modules
+  * [Modules](https://github.com/HubSpot/cms-theme-boilerplate/wiki/Modules)
   * Partials
   * Templates
   * Base
