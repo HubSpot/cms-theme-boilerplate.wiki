@@ -9,5 +9,5 @@
   * CSS
   * JavaScript
   * Themes
-* Upgrade guide
+* [Upgrade guide](https://github.com/HubSpot/cms-theme-boilerplate/wiki/Upgrade-guide)
 * [Resources](https://github.com/HubSpot/cms-theme-boilerplate/wiki/Resources)
