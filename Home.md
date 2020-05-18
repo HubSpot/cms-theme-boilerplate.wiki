@@ -1,4 +1,4 @@
-**Table of contents:** 
+### Table of contents:
 * [Home](https://github.com/HubSpot/cms-theme-boilerplate/wiki)
 * Getting started
 * Contents:
