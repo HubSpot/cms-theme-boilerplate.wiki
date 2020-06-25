@@ -11,5 +11,8 @@ The HubSpot CMS Boilerplate is a great starting point for building a website on 
   * [CSS](https://github.com/HubSpot/cms-theme-boilerplate/wiki/CSS)
   * [JavaScript](https://github.com/HubSpot/cms-theme-boilerplate/wiki/JavaScript)
   * [Themes](https://github.com/HubSpot/cms-theme-boilerplate/wiki/Themes)
+* Features: 
+  * [Performance](https://github.com/HubSpot/cms-theme-boilerplate/wiki/Performance)
+  * [SEO](https://github.com/HubSpot/cms-theme-boilerplate/wiki/SEO)
 * [Upgrade guide](https://github.com/HubSpot/cms-theme-boilerplate/wiki/Upgrade-guide)
 * [Resources](https://github.com/HubSpot/cms-theme-boilerplate/wiki/Resources)
