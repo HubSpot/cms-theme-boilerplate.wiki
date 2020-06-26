@@ -3,6 +3,6 @@ The HubSpot CMS Boilerplate has been optimized for performance. The [HubSpot CMS
 1. Cleaned up any template errors/warnings and resolved any [code alerts](https://developers.hubspot.com/docs/cms/developer-reference/debugging-and-errors/code-alerts) to ensure the built-in [CSS minifying and combining](https://developers.hubspot.com/docs/cms/developer-reference/cdn#css-minification-and-combining) works properly.
 2. Compressed images to reduce the overall file size. There are several free tools out there for this. We used https://compressor.io. 
 3. Reduced page requests as much as possible. As Google fonts are automatically loaded based on fonts added via theme settings, we removed the fallback Google font that was manually set in our `base.html` file. 
-4. Move any applicable render blocking resources to the footer. We ensured that all JavaScript was pushed to the footer of the page using the `require_js` HubL [tag](https://developers.hubspot.com/docs/cms/hubl/tags#require-js) and [function](https://developers.hubspot.com/docs/cms/hubl/functions#require-js). 
+4. Moved any applicable render blocking resources to the footer. We ensured that all JavaScript was pushed to the footer of the page using the `require_js` HubL [tag](https://developers.hubspot.com/docs/cms/hubl/tags#require-js) and [function](https://developers.hubspot.com/docs/cms/hubl/functions#require-js). 
 
 For more information on optimizing your HubSpot website please reference our [_Optimizing your CMS Hub site for performance_ article](https://developers.hubspot.com/docs/cms/guides/speed). 
