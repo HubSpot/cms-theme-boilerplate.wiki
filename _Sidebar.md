@@ -12,5 +12,6 @@
 * Features: 
   * [Performance](https://github.com/HubSpot/cms-theme-boilerplate/wiki/Performance)
   * [SEO](https://github.com/HubSpot/cms-theme-boilerplate/wiki/SEO)
+  * [Accessibility](https://github.com/HubSpot/cms-theme-boilerplate/wiki/Accessibility)
 * [Upgrade guide](https://github.com/HubSpot/cms-theme-boilerplate/wiki/Upgrade-guide)
 * [Resources](https://github.com/HubSpot/cms-theme-boilerplate/wiki/Resources)
