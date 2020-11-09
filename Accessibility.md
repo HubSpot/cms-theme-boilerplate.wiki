@@ -1,0 +1,8 @@
+The HubSpot CMS Boilerplate is in the process of being updated to account for accessibility. We will use a combination of [Google Lighthouse](https://web.dev/accessibility-scoring/), [Axe](https://www.deque.com/axe/), and manual testing to ensure there is a good starting point for accessibility. So far, we've made the following updates to the HubSpot CMS Boilerplate to account for accessibility: 
+
+1. [Adding a navigation skipper](https://github.com/HubSpot/cms-theme-boilerplate/pull/262) to allow users who use the keyboard to navigate the page to easily be able to skip down to the main content of a page. 
+2. [Removing aria hidden on drop down menu items](https://github.com/HubSpot/cms-theme-boilerplate/pull/265). There is more work being planned to make the menu accessible but for the time being removing this will help with going through the navigation menu items. 
+3. [Updating blog headers to flow in sequential order](https://github.com/HubSpot/cms-theme-boilerplate/pull/255/files).
+4. [Improving the accessibility of blog images](https://github.com/HubSpot/cms-theme-boilerplate/pull/249) by making them images vs. background images (allowed for an optional alt text on images) and added an aria label on the article tag. 
+
+For more information on accessibility in the context of HubSpot [please reference this article](https://developers.hubspot.com/docs/cms/developer-reference/accessibility). If you are using the HubSpot CMS Boilerplate and notice an accessibility issue or would like to help us improve the accessibility of the HubSpot CMS Boilerplate, please reference our [contributing guide here](https://github.com/HubSpot/cms-theme-boilerplate/blob/master/CONTRIBUTING.md). 
