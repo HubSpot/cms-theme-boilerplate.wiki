@@ -1,10 +1,8 @@
-The HubSpot CMS Boilerplate is a great starting point for building a website on the HubSpot CMS. To keep your projects up to date with the HubSpot CMS Boilerplate repository we'd recommend following and starring the repository and keeping track of new releases.
+The HubSpot CMS Boilerplate is a great starting point for building a website on the HubSpot CMS. To keep your projects up to date with the HubSpot CMS Boilerplate repository we'd recommend watching and starring the repository and keeping track of [new releases](https://github.com/HubSpot/cms-theme-boilerplate/releases).
 
 ## Purpose
 
-The [HubSpot CMS Boilerplate](https://designers.hubspot.com/docs/building-blocks/themes/hubspot-cms-boilerplate) is designed to offer developers a head start in the website building process. While the boilerplate represents HubSpot's opinionated best practices, we intend to learn from similar projects and feedback. We hope it offers inspiration and utility for all website projects!
-
-Follow and star the repository to stay up-to-date with product releases and evolving best practices for building websites on the HubSpot CMS.
+The [HubSpot CMS Boilerplate](https://designers.hubspot.com/docs/building-blocks/themes/hubspot-cms-boilerplate) is designed to offer developers a head start in the website building process. While the HubSpot CMS Boilerplate represents HubSpot's opinionated best practices, we intend to learn from similar projects and feedback. We hope it offers inspiration and utility for all website projects!
 
 ## Style guide
 
@@ -16,7 +14,7 @@ If you’re interested in contributing to the HubSpot CMS Boilerplate, please re
 
 ## Versioning
 
-Previous releases and their documentation are available for [download](https://github.com/HubSpot/cms-theme-boilerplate/releases). For transparency into future releases, we’ll be creating a project board that documents our planning for each [upcoming version](https://github.com/HubSpot/cms-theme-boilerplate/projects).
+Previous releases and their documentation are available for [download](https://github.com/HubSpot/cms-theme-boilerplate/releases). To provide transparency into future releases, we create a project board that documents our planning in preparation for each [upcoming major and minor version](https://github.com/HubSpot/cms-theme-boilerplate/projects).
 
 ## Community
 
