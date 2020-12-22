@@ -4,3 +4,5 @@ The HubSpot CMS Boilerplate has been optimized for SEO. The [HubSpot CMS Boilerp
 2. Improved link text within the HubSpot CMS Boilerplate's default content to be more descriptive (e.g. changing a button on the home page from "Click here" to "See more options"). 
 3. Made sure all non-decorative images had descriptive `alt` text.
 4. Optimized templates for [better performance and page speed](https://github.com/HubSpot/cms-theme-boilerplate/wiki/Performance). 
+
+If you are using the HubSpot CMS Boilerplate and notice an SEO issue or would like to help us improve the SEO of the HubSpot CMS Boilerplate, please reference our [contributing guide here](https://github.com/HubSpot/cms-theme-boilerplate/blob/master/CONTRIBUTING.md). 
