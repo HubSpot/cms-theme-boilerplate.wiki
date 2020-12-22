@@ -2,8 +2,6 @@ In addition to the [default HubSpot modules](https://designers.hubspot.com/docs/
 
 **Please note:** For module fields that can be referenced by another module field, we use field paths for the field IDs in the `fields.json` of our modules. An example of this is where [this card group field](https://github.com/HubSpot/cms-theme-boilerplate/blob/master/src/modules/card-section.module/fields.json#L9) is referring to the field ID of [this card title field](https://github.com/HubSpot/cms-theme-boilerplate/blob/master/src/modules/card-section.module/fields.json#L27) so that the card group field can be ordered based on the text in the card title field. We found that this approach was easier to read and maintain.
 
-## The five additional modules that are included in the HubSpot CMS Boilerplate are:
-
 ### Card section:
 
 <img src="https://f.hubspotusercontent10.net/hubfs/7303166/Boilerplate/card-section.png" width="500">
