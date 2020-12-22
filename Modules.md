@@ -32,4 +32,4 @@ The pricing card module is a pricing card that allows you to change the header, 
 
 <img src="https://cdn2.hubspot.net/hubfs/7303166/Boilerplate/social-follow.png" width="500">
 
-The social follow module is a [repeatable set]((https://developers.hubspot.com/docs/cms/building-blocks/module-theme-fields-overview#repeaters) of social icons that are used to link to social media accounts. There are several default social accounts available and an option to choose a custom icon from HubSpot’s set of icons included in the [icon field](https://developers.hubspot.com/docs/cms/building-blocks/module-theme-fields#icon). 
+The social follow module is a [repeatable set](https://developers.hubspot.com/docs/cms/building-blocks/module-theme-fields-overview#repeaters) of social icons that are used to link to social media accounts. There are several default social accounts available and an option to choose a custom icon from HubSpot’s set of icons included in the [icon field](https://developers.hubspot.com/docs/cms/building-blocks/module-theme-fields#icon). 
