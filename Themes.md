@@ -6,7 +6,7 @@ The second is the `fields.json` file which is used to create fields that content
 
 ![Theme settings](https://cdn2.hubspot.net/hubfs/7303166/Boilerplate/theme-settings.png)
 
-Lastly, we include a `theme-overrides.css` file. While the first two files in the theme are mandatory for a theme to be created, the `theme-overrides.css` file is our opinionated approach to passing your theme values from your `fields.json` file into your CSS in an easy to manage way. We've also included a `fallback.css` file which includes the same styles as `theme-overrides.css` in raw CSS that can be optionally used if you wanted to start using the HubSpot CMS Boilerplate without any theme settings. 
+Lastly, we include a `theme-overrides.css` file. While the first two files in the theme are mandatory for a theme to be created, the `theme-overrides.css` file is our opinionated approach to passing your theme values from your `fields.json` file into your CSS in an easy to manage way.
 
 At the top of the `theme-overrides.css` file, we set HubL variables that reference back to the theme values in `fields.json`. The reason we used HubL variables at the top of the `theme-overrides.css` style sheet was for two main reasons: 
 1. Theme values names can get fairly long (especially if the field being referenced is grouped multiple times).
