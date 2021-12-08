@@ -9,6 +9,7 @@
   * [CSS](https://github.com/HubSpot/cms-theme-boilerplate/wiki/CSS)
   * [JavaScript](https://github.com/HubSpot/cms-theme-boilerplate/wiki/JavaScript)
   * [Theme settings](https://github.com/HubSpot/cms-theme-boilerplate/wiki/Themes)
+  * [Top level files](https://github.com/HubSpot/cms-theme-boilerplate/wiki/Top-level-files)
 * Features: 
   * [Accessibility](https://github.com/HubSpot/cms-theme-boilerplate/wiki/Accessibility)
   * [Browser support](https://github.com/HubSpot/cms-theme-boilerplate/wiki/Browser-support)
